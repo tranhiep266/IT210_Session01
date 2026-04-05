@@ -1,0 +1,13 @@
+Start
+-> nhận request
+-> check tồn kho
+-> không đủ hàng -> return false
+-> đủ hàng
+-> tính tiền
+-> check số dư
+-> không đủ tiền -> return false
+-> đủ tiền
+-> trừ tiền
+-> cập nhật tồn kho
+-> return true
+End

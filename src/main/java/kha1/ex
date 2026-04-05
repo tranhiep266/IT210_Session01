@@ -1,0 +1,2 @@
+RechargeService tự tạo ra InternalPaymentGateway -> class bị gắn chặt, mất tính linh hoạt mở rộng
+Vi phạm class tự kiểm soát dependency

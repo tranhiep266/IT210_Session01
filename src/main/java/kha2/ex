@@ -1,0 +1,1 @@
+Tất cả người dùng đang dùng chung 1 object PlaySession, dẫn đến chia sẻ dữ liệu playTime, gây tính tiền sai

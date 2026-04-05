@@ -1,0 +1,11 @@
+So sánh Constructor Injection và Field Injection
+
+                                Constructor             |                Field
+Tính bất biến                       ✅                  |                  ❌
+Unit test                           ✅                  |                  ❌
+Phát hiện lỗi sớm                   ✅                  |                  ❌
+Rõ dependency                       ✅                  |                  ❌
+Null safety                         ✅                  |                  ❌
+Xử lý lỗi SMS                       ✅                  |                  ❌
+
+-> chọn Constructor Injection
